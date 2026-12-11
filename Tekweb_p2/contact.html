@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak — Valentino</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Kontak Valentino</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="about.html">Tentang Saya</a></li>
+                <li><a href="contact.html"><strong>Kontak</strong></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <section id="form-kontak">
+            <h2>Form Kontak</h2>
+            <form action="#" method="POST">
+                <fieldset>
+                    <legend>Kirim Pesan</legend>
+
+                    <label for="nama">Nama Lengkap: *</label><br>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required><br><br>
+
+                    <label for="email">Email: *</label><br>
+                    <input type="email" id="email" name="email" placeholder="contoh@email.com" required><br><br>
+
+                    <label for="telepon">Nomor Telepon / WhatsApp:</label><br>
+                    <input type="tel" id="telepon" name="telepon" placeholder="081234567890"><br><br>
+
+                    <label for="tanggal">Tanggal Diskusi:</label><br>
+                    <input type="date" id="tanggal" name="tanggal"><br><br>
+
+                    <label for="subjek">Subjek: *</label><br>
+                    <select id="subjek" name="subjek" required>
+                        <option value="">-- Pilih Subjek --</option>
+                        <option value="tugas">Diskusi Tugas Kuliah</option>
+                        <option value="proyek">Kolaborasi Proyek</option>
+                        <option value="umum">Pertanyaan Umum</option>
+                    </select><br><br>
+
+                    <label>Prioritas Pesan:</label><br>
+                    <input type="radio" id="normal" name="prioritas" value="normal" checked>
+                    <label for="normal">Normal</label>
+                    <input type="radio" id="penting" name="prioritas" value="penting">
+                    <label for="penting">Penting</label><br><br>
+
+                    <label for="pesan">Pesan: *</label><br>
+                    <textarea id="pesan" name="pesan" rows="5" cols="45" placeholder="Tulis pesan Anda di sini..." maxlength="500" required></textarea><br>
+                    <small>Maksimal 500 karakter</small><br><br>
+
+                    <input type="checkbox" id="konfirmasi" name="konfirmasi" value="ya" required>
+                    <label for="konfirmasi">Saya setuju data ini digunakan untuk membalas pesan saya. *</label><br><br>
+
+                    <button type="submit">Kirim</button>
+                    <button type="reset">Reset</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <section id="media-sosial">
+            <h2>Media Sosial</h2>
+            <ul>
+                <li>GitHub: <a href="https://github.com/RajaSigma69" target="_blank" rel="noopener noreferrer">github.com/RajaSigma69</a></li>
+                <li>Website Kampus: <a href="https://uad.ac.id" target="_blank" rel="noopener noreferrer">Universitas Ahmad Dahlan</a></li>
+                <li>Instagram: <a href="https://www.instagram.com/vlntnys?evlk=MWFocmwyaTd0c3Q0Zg==" target="_blank" rel="noopener noreferrer">Instagram Valentino</a></li>
+            </ul>
+        </section>
+
+        <section id="peta-kampus">
+            <h2>Lokasi Kampus (UAD Kampus 4 — FAST)</h2>
+            <iframe
+                title="Lokasi Kampus 4 Universitas Ahmad Dahlan"
+                src="https://maps.google.com/maps?q=Universitas+Ahmad+Dahlan+Kampus+4+Yogyakarta&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                width="600"
+                height="400"
+                style="border:0;"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Valentino (2500016044). <a href="index.html">Kembali ke Beranda</a></p>
+    </footer>
+
+</body>
+</html>
